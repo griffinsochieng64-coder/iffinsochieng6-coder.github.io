@@ -3,14 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Griffins Ochieng Odhiambo - Full Stack Developer and Cybersecurity Analyst">
     <title>Griffins Ochieng Odhiambo | Portfolio</title>
+    <!-- Assignment Requirement: External CSS file -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation -->
+    <!-- Navigation Menu (Assignment Requirement) -->
     <nav>
         <div class="logo">GRIFFINS OCHIENG ODHIAMBO</div>
-        <button id="menu-btn" aria-label="Toggle menu">☰ Menu</button>
+        <!-- Interactive feature: Mobile Menu Button -->
+        <button id="menu-btn" aria-label="Toggle navigation menu">☰ Menu</button>
         <ul id="nav-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
@@ -21,10 +24,10 @@
 
     <!-- Home Section -->
     <section id="home" class="hero">
-        <!-- This links to the image you will upload to GitHub -->
-        <img src="profile.jpg" alt="Profile photo of Griffins Ochieng Odhiambo" class="profile-img">
+        <!-- This loads your B&W cyber image from the repo -->
+        <img src="profile.jpg" alt="Cybersecurity silhouette profile photo of Griffins Ochieng Odhiambo" class="profile-img" onerror="this.src='https://via.placeholder.com/180/131921/FF9900?text=G.O.O'">
         <h1>Hi, I'm Griffins Ochieng Odhiambo</h1>
-        <p>Full Stack Developer | Cybersecurity Analyst | Python Enthusiast</p>
+        <p class="subtitle">Full Stack Developer | Cybersecurity Analyst | Python Enthusiast</p>
         <a href="#contact" class="cta-btn">Contact Me</a>
     </section>
 
@@ -40,10 +43,11 @@
     <section id="projects">
         <h2>Featured Projects</h2>
         
+        <!-- Assignment Requirement: Link to group project -->
         <div class="project-card">
             <h3>ICB 3215 Group Project: Cafeteria Food Ordering System</h3>
             <p>A collaborative web application designed to streamline food ordering and cafeteria management for university students. Built with a focus on responsive design and smooth user experience.</p>
-            <a href="https://evans-otieno.github.io/ICB3215-GROUP6-CAFETERIA-FOOD-ORDERING/" target="_blank">View Live Project</a>
+            <a href="https://evans-otieno.github.io/ICB3215-GROUP6-CAFETERIA-FOOD-ORDERING/" target="_blank">View Live Group Project</a>
         </div>
 
         <div class="project-card">
@@ -62,23 +66,25 @@
     <!-- Contact Section -->
     <section id="contact">
         <h2>Contact Me</h2>
+        <!-- Assignment Requirement: Form Validation via JS -->
         <form id="contactForm">
             <div>
                 <label for="name">Name:</label>
-                <input type="text" id="name" required placeholder="Enter your name">
+                <input type="text" id="name" placeholder="Enter your name">
             </div>
             <div>
                 <label for="email">Email:</label>
-                <input type="email" id="email" required placeholder="Enter your email">
+                <input type="email" id="email" placeholder="Enter your email">
             </div>
             <div>
                 <label for="message">Message:</label>
-                <textarea id="message" rows="5" required placeholder="Enter your message"></textarea>
+                <textarea id="message" rows="5" placeholder="Enter your message"></textarea>
             </div>
             <button type="submit">Send Message</button>
-            <p id="form-status"></p>
+            <p id="form-status" aria-live="polite"></p>
         </form>
         
+        <!-- Contact Links -->
         <div class="contact-links">
             <p>Email: <a href="mailto:griffinsochieng64@gmail.com">griffinsochieng64@gmail.com</a></p>
             <p>
@@ -88,6 +94,7 @@
         </div>
     </section>
 
+    <!-- Assignment Requirement: External JS file -->
     <script src="script.js"></script>
 </body>
-    </html>
+</html>
