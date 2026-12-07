@@ -6,6 +6,13 @@ menuBtn.addEventListener('click', () => {
     navLinks.classList.toggle('active');
 });
 
+// Close menu when a link is clicked on mobile
+navLinks.addEventListener('click', (e) => {
+    if (e.target.tagName === 'A') {
+        navLinks.classList.remove('active');
+    }
+});
+
 // 2. FORM VALIDATION
 const form = document.getElementById('contactForm');
 const formStatus = document.getElementById('form-status');
@@ -19,13 +26,13 @@ form.addEventListener('submit', (e) => {
 
     if (name === '' || email === '' || message === '') {
         formStatus.textContent = "Error: All fields are required.";
-        formStatus.style.color = "red";
-    } else if (!email.includes('@')) {
+        formStatus.style.color = "#d32f2f"; // Red
+    } else if (!email.includes('@') || !email.includes('.')) {
         formStatus.textContent = "Error: Please enter a valid email address.";
-        formStatus.style.color = "red";
+        formStatus.style.color = "#d32f2f"; // Red
     } else {
         formStatus.textContent = "Success! Message sent.";
-        formStatus.style.color = "green";
+        formStatus.style.color = "#388e3c"; // Green
         form.reset(); // Clear form
     }
 });
