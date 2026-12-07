@@ -1,4 +1,4 @@
-# Griffin Sochieng - Personal Portfolio
+# Griffins ochieng - Personal Portfolio
 
 This is my personal portfolio website built for the ICB 3215 - Web Application Technologies assignment.
 
