@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Griffin Sochieng | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Griffin Sochieng</div>
+        <button id="menu-btn" aria-label="Toggle menu">☰ Menu</button>
+        <ul id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <!-- Replace src with a real photo URL or file name later -->
+        <img src="https://via.placeholder.com/150" alt="Profile photo of Griffin Sochieng" class="profile-img">
+        <h1>Hi, I'm Griffin Sochieng</h1>
+        <p>Full Stack Developer | Cybersecurity Analyst | Python Enthusiast</p>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p><strong>Education:</strong> BSc. in Computer Science (Jaramogi Oginga Odinga University of Science and Technology).</p>
+        <p><strong>Skills:</strong> HTML, CSS, JavaScript, Python, Network Security, Penetration Testing.</p>
+        <p>I build secure, scalable web applications and automate security processes using Python.</p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-card">
+            <h3>Full-Stack E-Commerce Platform</h3>
+            <p>Built with React, Node.js, and MongoDB.</p>
+            <a href="#">View Project</a>
+        </div>
+        <div class="project-card">
+            <h3>Python Vulnerability Scanner</h3>
+            <p>A Python tool for scanning network ports and identifying vulnerabilities.</p>
+            <a href="#">View Project</a>
+        </div>
+        <div class="project-card">
+            <h3>Group Project (ICB 3215)</h3>
+            <p>Collaborative Web Application project for Web Application Technologies.</p>
+            <a href="#">Link to Group Project</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+            </div>
+            <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+            </div>
+            <div>
+                <label for="message">Message:</label>
+                <textarea id="message" required></textarea>
+            </div>
+            <button type="submit">Send Message</button>
+            <p id="form-status"></p>
+        </form>
+        <p>Email: your-email@example.com | <a href="https://github.com/griffinsochieng64-coder">GitHub</a> | <a href="#">LinkedIn</a></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+  </html>
