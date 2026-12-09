@@ -1,100 +1,345 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Griffins Ochieng Odhiambo - Full Stack Developer and Cybersecurity Analyst">
-    <title>Griffins Ochieng Odhiambo | Portfolio</title>
-    <!-- Assignment Requirement: External CSS file -->
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Griffin Ochieng Odhiambo — Computer Security & Forensics Student. Evidence handling, network analysis, secure coding." />
+  <title>Griffin Ochieng Odhiambo — Security & Forensics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    <!-- Navigation Menu (Assignment Requirement) -->
-    <nav>
-        <div class="logo">GRIFFINS OCHIENG ODHIAMBO</div>
-        <!-- Interactive feature: Mobile Menu Button -->
-        <button id="menu-btn" aria-label="Toggle navigation menu">☰ Menu</button>
-        <ul id="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
+
+  <!-- ============ NAV ============ -->
+  <nav class="nav" id="nav">
+    <a href="#top" class="nav__brand">GO<span>_</span></a>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#strengths">Strengths</a></li>
+      <li><a href="#toolkit">Toolkit</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="top">
+    <div class="hero__grid">
+      <div class="hero__content reveal">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 class="hero__title">Griffin<br /><span>Ochieng Odhiambo</span></h1>
+        <p class="hero__role">Computer Security &amp; Forensics Student</p>
+        <p class="hero__tagline">
+          I study how systems fail and how evidence survives scrutiny.
+          Then I build practical, secure tools from what I learn.
+        </p>
+        <ul class="tags">
+          <li>Evidence handling</li>
+          <li>Network analysis</li>
+          <li>Secure coding</li>
         </ul>
-    </nav>
-
-    <!-- Home Section -->
-    <section id="home" class="hero">
-        <!-- This loads your B&W cyber image from the repo -->
-        <img src="profile.jpg" alt="Cybersecurity silhouette profile photo of Griffins Ochieng Odhiambo" class="profile-img" onerror="this.src='https://via.placeholder.com/180/131921/FF9900?text=G.O.O'">
-        <h1>Hi, I'm Griffins Ochieng Odhiambo</h1>
-        <p class="subtitle">Full Stack Developer | Cybersecurity Analyst | Python Enthusiast</p>
-        <a href="#contact" class="cta-btn">Contact Me</a>
-    </section>
-
-    <!-- About Section -->
-    <section id="about">
-        <h2>About Me</h2>
-        <p><strong>Education:</strong> BSc. in Computer Science at Jaramogi Oginga Odinga University of Science and Technology (Expected Graduation: 2027).</p>
-        <p><strong>Skills:</strong> HTML, CSS, JavaScript, Python, Network Security, Penetration Testing, Git & GitHub.</p>
-        <p>I am a dedicated technology professional specializing in building secure, scalable web applications while maintaining a strong focus on cybersecurity. I leverage Python for automation and security scripting, aiming to bridge the gap between robust software development and resilient network defense.</p>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2>Featured Projects</h2>
-        
-        <!-- Assignment Requirement: Link to group project (EXACT LINK APPLIED) -->
-        <div class="project-card">
-            <h3>ICB 3215 Group Project: Cafeteria Food Ordering System</h3>
-            <p>A collaborative web application designed to streamline food ordering and cafeteria management for university students. Built with a focus on responsive design and smooth user experience.</p>
-            <a href="https://evans-otieno.github.io/ICB3215-GROUP-6-CAFETERIA/" target="_blank">View Live Group Project</a>
+        <div class="hero__cta">
+          <a href="#work" class="btn btn--primary">View work</a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
         </div>
+      </div>
 
-        <div class="project-card">
-            <h3>Python Vulnerability Scanner</h3>
-            <p>Developed a Python-based automated tool that scans network endpoints to identify open ports, outdated services, and common misconfigurations. Features automated report generation.</p>
-            <a href="https://github.com/griffinsochieng64-coder" target="_blank">View Code on GitHub</a>
+      <aside class="hero__panel reveal">
+        <div class="verified">
+          <span class="verified__dot"></span>
+          <span>Evidence integrity verified</span>
         </div>
-
-        <div class="project-card">
-            <h3>Full-Stack E-Commerce Platform</h3>
-            <p>A secure e-commerce application featuring JWT user authentication, a persistent shopping cart, and a secure checkout flow. (Currently in development).</p>
-            <a href="https://github.com/griffinsochieng64-coder" target="_blank">View Code on GitHub</a>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__num" data-count="12">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Projects built</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="40">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Topics explored</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="30">0</span><span class="stat__plus">+</span>
+            <span class="stat__label">Tools used</span>
+          </div>
         </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <!-- Assignment Requirement: Form Validation via JS -->
-        <form id="contactForm">
-            <div>
-                <label for="name">Name:</label>
-                <input type="text" id="name" placeholder="Enter your name">
-            </div>
-            <div>
-                <label for="email">Email:</label>
-                <input type="email" id="email" placeholder="Enter your email">
-            </div>
-            <div>
-                <label for="message">Message:</label>
-                <textarea id="message" rows="5" placeholder="Enter your message"></textarea>
-            </div>
-            <button type="submit">Send Message</button>
-            <p id="form-status" aria-live="polite"></p>
-        </form>
-        
-        <!-- Contact Links -->
-        <div class="contact-links">
-            <p>Email: <a href="mailto:griffinsochieng64@gmail.com">griffinsochieng64@gmail.com</a></p>
-            <p>
-                <a href="https://github.com/griffinsochieng64-coder" target="_blank">GitHub Profile</a> | 
-                <a href="#" target="_blank">LinkedIn Profile</a>
-            </p>
+        <div class="chain">
+          <span class="chain__label">Chain of custody</span>
+          <span class="chain__bar"><i></i></span>
+          <span class="chain__status">SEALED</span>
         </div>
-    </section>
+      </aside>
+    </div>
+  </header>
 
-    <!-- Assignment Requirement: External JS file -->
-    <script src="script.js"></script>
+  <!-- ============ PILLARS 01–04 ============ -->
+  <section class="section pillars" aria-label="Approach">
+    <article class="pillar reveal">
+      <span class="pillar__num">01</span>
+      <h3>Security mindset</h3>
+      <p>I look at every system the way an attacker would, then build the way a defender must.</p>
+    </article>
+    <article class="pillar reveal">
+      <span class="pillar__num">02</span>
+      <h3>Forensics focus</h3>
+      <p>Evidence is only as strong as its handling. I document every step.</p>
+    </article>
+    <article class="pillar reveal">
+      <span class="pillar__num">03</span>
+      <h3>Problem solver</h3>
+      <p>Calm, methodical, and curious when things break.</p>
+    </article>
+    <article class="pillar reveal">
+      <span class="pillar__num">04</span>
+      <h3>Practical builder</h3>
+      <p>I turn what I study into tools people can actually use.</p>
+    </article>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="section__head reveal">
+      <p class="eyebrow">About me</p>
+      <h2>I study how systems fail,<br />so I can help them hold.</h2>
+    </div>
+
+    <div class="about__grid">
+      <div class="about__avatar reveal" aria-hidden="true">GO</div>
+      <div class="about__body reveal">
+        <p>
+          Most of what I know about security, I learned by breaking things on purpose
+          in labs built for it. I study how systems fail, how an attacker moves through
+          a network, and how an investigator rebuilds events from logs, metadata and
+          disk images, so the evidence still stands when someone challenges it.
+        </p>
+        <h4>What drives me</h4>
+        <p>
+          The moment scattered artefacts become a clear timeline. That discipline —
+          careful, repeatable and honest about what the evidence does and doesn't show —
+          is what I want to bring to defensive security and to every tool I build.
+        </p>
+      </div>
+    </div>
+
+    <div class="about__counters">
+      <div class="counter reveal">
+        <span class="counter__num" data-count="1">0</span>
+        <span class="counter__label">Project built</span>
+      </div>
+      <div class="counter reveal">
+        <span class="counter__num" data-count="25">0</span><span class="counter__plus">+</span>
+        <span class="counter__label">Skills learned</span>
+      </div>
+      <div class="counter reveal">
+        <span class="counter__num" data-count="40">0</span><span class="counter__plus">+</span>
+        <span class="counter__label">Security topics explored</span>
+      </div>
+      <div class="counter reveal">
+        <span class="counter__num" data-count="30">0</span><span class="counter__plus">+</span>
+        <span class="counter__label">Tools used</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STRENGTHS ============ -->
+  <section class="section strengths" id="strengths">
+    <div class="section__head reveal">
+      <p class="eyebrow">Core strengths</p>
+      <h2>A foundation built on practice,<br />not just theory.</h2>
+    </div>
+
+    <div class="grid grid--3">
+      <article class="card reveal">
+        <h3>Cybersecurity fundamentals</h3>
+        <p>Threat models, CIA triad, access control, and basic web security concepts.</p>
+        <ul class="chips">
+          <li>Secure coding basics</li><li>Web security</li><li>Risk thinking</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <h3>Digital forensics</h3>
+        <p>Acquiring, preserving and analysing evidence with a clear chain of custody.</p>
+        <ul class="chips">
+          <li>Evidence handling</li><li>Disk analysis</li><li>Log analysis</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <h3>Programming</h3>
+        <p>Readable code that automates boring work and tests ideas quickly.</p>
+        <ul class="chips">
+          <li>Python</li><li>JavaScript</li><li>HTML/CSS</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <h3>Networking</h3>
+        <p>How traffic moves, what normal looks like, and where it goes wrong.</p>
+        <ul class="chips">
+          <li>TCP/IP</li><li>DNS &amp; HTTP</li><li>Packet capture</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <h3>Systems and OS</h3>
+        <p>Comfortable on Linux and Windows, and in virtual labs I can safely break.</p>
+        <ul class="chips">
+          <li>Linux</li><li>Windows admin</li><li>Virtualization</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <h3>Problem solving</h3>
+        <p>Incident response fundamentals: triage, contain, investigate, learn.</p>
+        <ul class="chips">
+          <li>Triage</li><li>Root cause</li><li>Hypothesis testing</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <h3>Research and documentation</h3>
+        <p>Clear technical writing that someone else can reproduce.</p>
+        <ul class="chips">
+          <li>Technical writing</li><li>Git &amp; GitHub</li><li>Lab notes</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <h3>Communication and teamwork</h3>
+        <p>Explaining risk plainly to people who are not technical.</p>
+        <ul class="chips">
+          <li>Presenting</li><li>Peer review</li><li>Awareness training</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ TOOLKIT ============ -->
+  <section class="section toolkit" id="toolkit">
+    <div class="section__head reveal">
+      <p class="eyebrow">Toolkit</p>
+      <h2>The tools I use,<br />and what I use them for.</h2>
+    </div>
+
+    <div class="grid grid--4">
+      <div class="tool reveal"><span class="tool__name">VS Code</span><span class="tool__use">Daily editor</span></div>
+      <div class="tool reveal"><span class="tool__name">GitHub</span><span class="tool__use">Version control</span></div>
+      <div class="tool reveal"><span class="tool__name">Kali Linux</span><span class="tool__use">Lab testing</span></div>
+      <div class="tool reveal"><span class="tool__name">VirtualBox</span><span class="tool__use">Isolated labs</span></div>
+      <div class="tool reveal"><span class="tool__name">Wireshark</span><span class="tool__use">Traffic analysis</span></div>
+      <div class="tool reveal"><span class="tool__name">Burp Suite</span><span class="tool__use">Web testing</span></div>
+      <div class="tool reveal"><span class="tool__name">Autopsy</span><span class="tool__use">Disk forensics</span></div>
+      <div class="tool reveal"><span class="tool__name">Python</span><span class="tool__use">Automation</span></div>
+      <div class="tool reveal"><span class="tool__name">PowerShell</span><span class="tool__use">Windows admin</span></div>
+      <div class="tool reveal"><span class="tool__name">Obsidian</span><span class="tool__use">Study notes</span></div>
+      <div class="tool reveal"><span class="tool__name">Figma</span><span class="tool__use">Interface design</span></div>
+      <div class="tool reveal"><span class="tool__name">Nmap</span><span class="tool__use">Network discovery</span></div>
+    </div>
+  </section>
+
+  <!-- ============ SELECTED WORK ============ -->
+  <section class="section work" id="work">
+    <div class="section__head reveal">
+      <p class="eyebrow">Selected work</p>
+      <h2>A JavaScript project<br />from my learning journey.</h2>
+      <p class="section__sub">One project, built to practise JavaScript and share what I am learning.</p>
+    </div>
+
+    <article class="project reveal">
+      <div class="project__meta">Learning project</div>
+      <h3 class="project__title">Learning JavaScript</h3>
+      <p class="project__desc">
+        A JavaScript project documenting my progress as I learn programming fundamentals,
+        build small features, and practise problem solving.
+      </p>
+      <ul class="chips">
+        <li>JavaScript</li><li>HTML</li><li>CSS</li>
+      </ul>
+      <p class="project__outcome">
+        <strong>Outcome:</strong> My first public project, created to demonstrate practical JavaScript skills.
+      </p>
+    </article>
+  </section>
+
+  <!-- ============ JOURNEY ============ -->
+  <section class="section journey" id="journey">
+    <div class="section__head reveal">
+      <p class="eyebrow">Learning journey</p>
+      <h2>From first lines of code<br />to investigating real evidence.</h2>
+    </div>
+
+    <ol class="timeline">
+      <li class="timeline__item reveal">
+        <span class="timeline__num">1</span>
+        <div><h4>Learning foundational programming</h4>
+        <p>Started with Python and web basics, and learned to read other people's code.</p></div>
+      </li>
+      <li class="timeline__item reveal">
+        <span class="timeline__num">2</span>
+        <div><h4>Exploring cybersecurity concepts</h4>
+        <p>Studied how attacks work so I could understand how to stop them.</p></div>
+      </li>
+      <li class="timeline__item reveal">
+        <span class="timeline__num">3</span>
+        <div><h4>Practising Linux and networking</h4>
+        <p>Built home labs, captured traffic and learned what normal looks like.</p></div>
+      </li>
+      <li class="timeline__item reveal">
+        <span class="timeline__num">4</span>
+        <div><h4>Studying digital forensics</h4>
+        <p>Learned acquisition, hashing, timelines and disciplined evidence handling.</p></div>
+      </li>
+      <li class="timeline__item reveal">
+        <span class="timeline__num">5</span>
+        <div><h4>Building real projects</h4>
+        <p>Shipped tools that solve real student and small-team problems.</p></div>
+      </li>
+      <li class="timeline__item reveal">
+        <span class="timeline__num">6</span>
+        <div><h4>Preparing for professional work</h4>
+        <p>Working toward internships, certifications and a career in security.</p></div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="section process">
+    <div class="section__head reveal">
+      <p class="eyebrow">How I work</p>
+      <h2>A repeatable way<br />to solve technical problems.</h2>
+    </div>
+
+    <div class="grid grid--3">
+      <article class="step reveal"><span class="step__k">Step 1</span><h3>Observe</h3><p>I watch how a system behaves before touching it, so I know what normal looks like.</p></article>
+      <article class="step reveal"><span class="step__k">Step 2</span><h3>Research</h3><p>I read documentation, advisories and write-ups to learn what is already known.</p></article>
+      <article class="step reveal"><span class="step__k">Step 3</span><h3>Analyse</h3><p>I form hypotheses and test them against logs, traffic and evidence.</p></article>
+      <article class="step reveal"><span class="step__k">Step 4</span><h3>Build</h3><p>I write the smallest secure solution that solves the problem.</p></article>
+      <article class="step reveal"><span class="step__k">Step 5</span><h3>Test</h3><p>I try to break my own work before anyone else does.</p></article>
+      <article class="step reveal"><span class="step__k">Step 6</span><h3>Improve</h3><p>I document what I learned and make the next version better.</p></article>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="contact__inner reveal">
+      <p class="eyebrow">Contact</p>
+      <h2>Have a role, project or question in mind?<br />Let's talk.</h2>
+      <p class="contact__sub">
+        I'm open to internships, mentorship and collaboration. I reply within two working days.
+      </p>
+      <div class="contact__links">
+        <a href="mailto:griffin.ochieng@example.com" class="btn btn--primary">Email me</a>
+        <a href="https://github.com/" class="btn btn--ghost" target="_blank" rel="noopener">GitHub</a>
+        <a href="#top" class="btn btn--ghost">Back to top</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Griffin Ochieng Odhiambo — Built with HTML, CSS &amp; JavaScript.</p>
+    <a href="#top" class="footer__top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
-</html>
+                                                         </html>
