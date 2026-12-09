@@ -1,50 +1,92 @@
-// 1. MOBILE MENU TOGGLE (Interactive Feature)
-const menuBtn = document.getElementById('menu-btn');
-const navLinks = document.getElementById('nav-links');
+/* ============================================================
+   Griffin Ochieng Odhiambo — Portfolio Scripts
+   Vanilla JS: counters, reveals, nav, footer year.
+   ============================================================ */
 
-menuBtn.addEventListener('click', () => {
-    navLinks.classList.toggle('active');
-});
+(function () {
+  'use strict';
 
-// Close menu when a link is clicked on mobile
-navLinks.addEventListener('click', (e) => {
-    if (e.target.tagName === 'A') {
-        navLinks.classList.remove('active');
-    }
-});
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-// 2. FORM VALIDATION
-const form = document.getElementById('contactForm');
-const formStatus = document.getElementById('form-status');
+  /* ---------- Animated counters ---------- */
+  const counters = document.querySelectorAll('[data-count]');
+  const animateCounter = (el) => {
+    const target = parseInt(el.dataset.count, 10) || 0;
+    const duration = 1400;
+    const start = performance.now();
+    const step = (now) => {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.round(target * eased);
+      if (progress < 1) requestAnimationFrame(step);
+      else el.textContent = target;
+    };
+    requestAnimationFrame(step);
+  };
 
-form.addEventListener('submit', (e) => {
-    e.preventDefault(); // Prevent page reload
-    
-    // Get values
-    const name = document.getElementById('name').value.trim();
-    const email = document.getElementById('email').value.trim();
-    const message = document.getElementById('message').value.trim();
+  const counterObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          animateCounter(entry.target);
+          counterObserver.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.5 }
+  );
+  counters.forEach((c) => counterObserver.observe(c));
 
-    // Clear previous status
-    formStatus.textContent = "";
-    
-    // Validation Logic
-    if (name === '' || email === '' || message === '') {
-        formStatus.textContent = "Error: All fields are required.";
-        formStatus.style.color = "#d32f2f"; // Red
-        return;
-    } 
-    
-    // Simple Email Validation Regex
-    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailPattern.test(email)) {
-        formStatus.textContent = "Error: Please enter a valid email address.";
-        formStatus.style.color = "#d32f2f"; // Red
-        return;
-    }
+  /* ---------- Reveal-on-scroll ---------- */
+  const reveals = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.15, rootMargin: '0px 0px -40px 0px' }
+  );
+  reveals.forEach((el) => revealObserver.observe(el));
 
-    // Success State
-    formStatus.textContent = "Success! Your message has been validated.";
-    formStatus.style.color = "#388e3c"; // Green
-    form.reset(); // Clear form
-});
+  /* ---------- Nav: scrolled state ---------- */
+  const nav = document.getElementById('nav');
+  if (nav) {
+    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 20);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  /* ---------- Nav: mobile toggle ---------- */
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  if (navToggle && navLinks) {
+    navToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+    navLinks.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  /* ---------- Smooth anchor fallback ---------- */
+  document.querySelectorAll('a[href^="#"]').forEach((a) => {
+    a.addEventListener('click', (e) => {
+      const id = a.getAttribute('href');
+      if (id.length < 2) return;
+      const target = document.querySelector(id);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+})();
